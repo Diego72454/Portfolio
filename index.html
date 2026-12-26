@@ -7,7 +7,6 @@
 <meta name="description" content="Estudante de Informática e desenvolvedor. Veja meus projetos: Lumen Care, Sabor Conquista e mais.">
 <meta name="theme-color" content="#1f1f21">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="google-site-verification" content="cqzpDlOZmqnYDvnskaWR_MIOiC11sHar9e7Lx5jmepM" />
 <meta property="og:type" content="website">
 <meta property="og:title" content="Diego Santana | Portfólio">
 <meta property="og:description" content="Estudante de Informática e desenvolvedor. Veja meus projetos: Lumen Care, Sabor Conquista e mais.">
@@ -16,7 +15,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Roboto:wght@400;500&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,9 +27,11 @@
       <a href="#inicio">Início</a>
       <a href="#sobre">Sobre</a>
       <a href="#projetos">Projetos</a>
+      <a href="#servicos">Serviços</a>
       <a href="#contato">Contato</a>
     </nav>
     <div class="acoes">
+      <a class="btn-nav" href="#contato">Fale comigo <span aria-hidden="true">↗</span></a>
       <button id="tema" aria-label="Alternar tema claro/escuro">
         <span class="knob">
           <svg class="lua" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
@@ -44,11 +45,17 @@
 
 <main>
 <section id="inicio">
-  <div>
-    <p class="ola">Olá, visitante! 👋</p>
-    <h1>Meu nome é Diego</h1>
-    <p class="papel">Estudante de Informática e desenvolvedor</p>
-    <div class="social">
+  <div class="hero-grid">
+    <div class="hero-texto">
+      <p class="ola">Olá, visitante! 👋</p>
+      <h1>Meu nome é <span class="grad">Diego</span></h1>
+      <p class="papel">Técnico em Informática e desenvolvedor</p>
+      <p class="resumo">Crio sistemas web e mobile, do banco de dados até a tela que a pessoa usa.</p>
+      <div class="cta">
+        <a class="btn cheio" href="#projetos">Ver projetos</a>
+        <a class="btn" href="curriculo-diego-santana.pdf" download>Baixar currículo</a>
+      </div>
+      <div class="social">
       <a href="https://www.linkedin.com/in/diego-santana-503a62210/" target="_blank" rel="noopener" aria-label="LinkedIn">
         <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zM9.5 9.75h3.8v1.6h.06c.53-1 1.84-2.06 3.78-2.06 4.04 0 4.78 2.66 4.78 6.1V21h-4v-4.8c0-1.15-.02-2.62-1.6-2.62-1.6 0-1.85 1.25-1.85 2.54V21h-4V9.75z"/></svg>
       </a>
@@ -59,16 +66,28 @@
         <svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.6 2L12 12.6 19.4 7H4.6zM4 17h16V9.2l-8 6-8-6V17z"/></svg>
       </a>
     </div>
+    </div>
   </div>
   <a class="scroll" href="#sobre">SCROLL<i></i></a>
 </section>
 
 <section id="sobre" class="sec">
   <div class="wrap">
-    <div class="titulo"><small>Quem sou eu</small><h2>Mais sobre mim</h2></div>
-    <p>Sou estudante do curso técnico em Informática integrado ao ensino médio, e estou na reta final da formação. Gosto de transformar ideias em sistemas que funcionam de verdade, do banco de dados até a tela que a pessoa usa.</p>
-    <p>Durante o curso construí projetos completos, com front-end, back-end e publicação online. Estou explorando as áreas de TI para escolher em qual delas aprofundar, e aprendendo algo novo a cada projeto.</p>
-    <p>Procuro uma oportunidade para colocar em prática o que aprendi e continuar evoluindo.</p>
+    <p class="rotulo">Sobre mim</p>
+    <h2 class="grande">Da sala de aula aos <em class="serif">sistemas no ar</em></h2>
+    <div class="sobre-grid">
+      <figure class="sobre-foto"><img src="images/diego-sobre.jpg" alt="Foto de Diego Santana" loading="lazy"></figure>
+      <div class="sobre-texto">
+        <p class="lead">Sou o Diego, técnico em Informática e desenvolvedor de Caetés, em Pernambuco. Trabalho com Java e Spring Boot no back-end, React no front-end e PostgreSQL no banco de dados.</p>
+        <p>Concluí em 2026 o curso técnico em Informática integrado ao ensino médio, no IFPE Garanhuns. Durante o curso construí projetos completos, com front-end, back-end e publicação online, e fui monitor da disciplina de Algoritmos.</p>
+        <p>Estou explorando as áreas de TI para escolher onde me aprofundar e procuro uma oportunidade para colocar em prática o que aprendi. Também faço <a class="link-serv" href="#servicos">sites e sistemas para pequenos negócios</a>.</p>
+        <div class="stats">
+          <div><b>6</b><span>projetos feitos</span></div>
+          <div><b>2026</b><span>curso técnico concluído</span></div>
+          <div><b>384 h</b><span>de monitoria de Algoritmos</span></div>
+        </div>
+      </div>
+    </div>
 
     <div class="skills">
       <div class="skill"><img src="images/tech/html5.svg" alt="Logo do HTML" width="44" height="44" loading="lazy">HTML</div>
@@ -88,8 +107,26 @@
   <div class="wrap">
     <div class="titulo"><small>Meus trabalhos</small><h2>Projetos</h2></div>
 
+        <article class="proj destaque">
+      <div class="thumb"><span class="selo ">No ar</span>
+        <img src="images/saude.jpg" alt="Tela de login do Lumen Care, com o lema Saúde na palma da sua mão" loading="lazy">
+      </div>
+      <div>
+        <h3>Lumen Care</h3>
+        <p>Meu projeto de conclusão do curso técnico: um sistema web para postos de saúde, pensado para acabar com a fila. O paciente se cadastra, pega fichas por especialidade, agenda consultas e acompanha o atendimento pelo celular, enquanto a administração cadastra os profissionais e cuida dos dados da unidade.</p>
+        <p style="margin-top:10px">O acesso é protegido por autenticação com JWT, o projeto é dividido em front-end e back-end e já está em produção.</p>
+        <div class="tags"><span>React</span><span>Vite</span><span>Java</span><span>Spring Boot</span><span>JWT</span></div>
+        <div class="links">
+          <a href="https://saudefacil.vercel.app" target="_blank" rel="noopener">Ver projeto</a>
+          <a href="https://github.com/Diego72454/saude-facil-frontend" target="_blank" rel="noopener">Front-end</a>
+          <a href="https://github.com/Diego72454/saude-facil-backend" target="_blank" rel="noopener">Back-end</a>
+        </div>
+      </div>
+    </article>
+
+    <div class="grade">
     <article class="proj">
-      <div class="thumb">
+      <div class="thumb"><span class="selo ">No ar</span>
         <img src="images/cardapio.jpg" alt="Tela do cardápio digital Sabor Conquista, com categorias e produtos" loading="lazy">
       </div>
       <div>
@@ -106,25 +143,8 @@
     </article>
 
     <article class="proj">
-      <div class="thumb">
-        <img src="images/saude.jpg" alt="Tela de login do Lumen Care, com o lema Saúde na palma da sua mão" loading="lazy">
-      </div>
-      <div>
-        <h3>Lumen Care</h3>
-        <p>Meu projeto de conclusão do curso técnico: um sistema web para postos de saúde, pensado para acabar com a fila. O paciente se cadastra, pega fichas por especialidade, agenda consultas e acompanha o atendimento pelo celular, enquanto a administração cadastra os profissionais e cuida dos dados da unidade.</p>
-        <p style="margin-top:10px">O acesso é protegido por autenticação com JWT, o projeto é dividido em front-end e back-end e já está em produção.</p>
-        <div class="tags"><span>React</span><span>Vite</span><span>Java</span><span>Spring Boot</span><span>JWT</span></div>
-        <div class="links">
-          <a href="https://saudefacil.vercel.app" target="_blank" rel="noopener">Ver projeto</a>
-          <a href="https://github.com/Diego72454/saude-facil-frontend" target="_blank" rel="noopener">Front-end</a>
-          <a href="https://github.com/Diego72454/saude-facil-backend" target="_blank" rel="noopener">Back-end</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="proj">
-      <div class="thumb">
-      <img src="images/Plataforma-escolar.png" alt="Tela da Plataforma Escolar de Jogos Educativos" loading="lazy">
+      <div class="thumb"><span class="selo cinza">Código no GitHub</span>
+        <img src="images/Plataforma-escolar.png" alt="Tela da Plataforma Escolar de Jogos Educativos" loading="lazy">
       </div>
       <div>
         <h3>Plataforma Escolar de Jogos Educativos</h3>
@@ -138,8 +158,7 @@
     </article>
 
     <article class="proj">
-      <div class="thumb">
-        
+      <div class="thumb"><span class="selo ">No ar</span>
         <img src="images/guia-garanunhs.jpg" alt="Tela do app Guia Turístico de Garanhuns" loading="lazy">
       </div>
       <div>
@@ -147,14 +166,14 @@
         <p>Aplicativo mobile educativo desenvolvido com React Native e Expo Router, que apresenta informações sobre os pontos turísticos, a gastronomia, os eventos e as dicas de visita de Garanhuns, a "Suíça Pernambucana", no Agreste de Pernambuco.</p>
         <div class="tags"><span>React Native</span><span>TypeScript</span><span>Expo Router</span><span>Node.js</span></div>
         <div class="links">
-          <a href="https://guia-de-garanhuns.vercel.app/" target="_blank" rel="noopener">Ver projeto</a>
+          <a href="https://guia-de-garanhuns.vercel.app" target="_blank" rel="noopener">Ver projeto</a>
           <a href="https://github.com/Diego72454/guia-de-garanhuns" target="_blank" rel="noopener">Ver no GitHub</a>
         </div>
       </div>
     </article>
 
     <article class="proj">
-      <div class="thumb">
+      <div class="thumb"><span class="selo ">No ar</span>
         <img src="images/saude-jovem.jpg" alt="Tela do site Saúde Jovem" loading="lazy">
       </div>
       <div>
@@ -169,7 +188,7 @@
     </article>
 
     <article class="proj">
-      <div class="thumb">
+      <div class="thumb"><span class="selo cinza">Código no GitHub</span>
         <!-- Para usar um print: salve em images/tcp.png e troque o <span> por <img src="images/tcp.png" alt="Tela da réplica do jogo"> -->
         <span>TCP</span>
       </div>
@@ -182,15 +201,55 @@
         </div>
       </div>
     </article>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" class="sec">
+  <div class="wrap">
+    <p class="rotulo">Serviços</p>
+    <h2 class="grande">Sites e sistemas para o <em class="serif">seu negócio</em></h2>
+    <p class="serv-intro">Faço sites e sistemas simples e bem-feitos para pequenos negócios. Os projetos acima mostram como eu trabalho.</p>
+    <div class="servicos-grid">
+      <article class="card-serv">
+        <svg class="ilu" viewBox="0 0 240 150" role="img" aria-label="Ilustração de um site"><rect x="8" y="8" width="224" height="134" rx="10" fill="#150f0e" stroke="#2e2321"/><circle cx="22" cy="21" r="3" fill="#3b2f2c"/><circle cx="33" cy="21" r="3" fill="#3b2f2c"/><circle cx="44" cy="21" r="3" fill="#3b2f2c"/><line x1="8" y1="32" x2="232" y2="32" stroke="#2e2321"/><rect x="24" y="48" width="78" height="9" rx="4" fill="#4a3b37"/><rect x="24" y="64" width="54" height="9" rx="4" fill="#4a3b37"/><rect x="24" y="84" width="64" height="5" rx="2.5" fill="#33272a"/><rect x="24" y="95" width="48" height="5" rx="2.5" fill="#33272a"/><rect x="24" y="112" width="40" height="14" rx="7" fill="#ffb23e"/><rect x="124" y="46" width="92" height="82" rx="8" fill="#2a1f1c"/><circle cx="190" cy="66" r="8" fill="#ffb23e"/><path d="M124 128 L160 90 L184 112 L200 98 L216 128Z" fill="#6b5232"/></svg>
+        <h3>Site</h3>
+        <p>A página do seu negócio no ar, com seus serviços, contato e redes sociais, e que abre bem no celular.</p>
+        <a class="btn" href="https://wa.me/5587991833766?text=Ol%C3%A1%2C%20Diego%21%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%3A%20Site." target="_blank" rel="noopener">Pedir orçamento</a>
+      </article>
+      <article class="card-serv">
+        <svg class="ilu" viewBox="0 0 240 150" role="img" aria-label="Ilustração de uma agenda online"><rect x="8" y="8" width="224" height="134" rx="10" fill="#150f0e" stroke="#2e2321"/><circle cx="22" cy="21" r="3" fill="#3b2f2c"/><circle cx="33" cy="21" r="3" fill="#3b2f2c"/><circle cx="44" cy="21" r="3" fill="#3b2f2c"/><line x1="8" y1="32" x2="232" y2="32" stroke="#2e2321"/><rect x="24" y="44" width="26" height="20" rx="4" fill="#4a3b37"/><rect x="57" y="44" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="90" y="44" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="123" y="44" width="26" height="20" rx="4" fill="#4a3b37"/><rect x="156" y="44" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="189" y="44" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="24" y="72" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="57" y="72" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="90" y="72" width="26" height="20" rx="4" fill="#4a3b37"/><rect x="123" y="72" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="156" y="72" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="189" y="72" width="26" height="20" rx="4" fill="#4a3b37"/><rect x="24" y="100" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="57" y="100" width="26" height="20" rx="4" fill="#4a3b37"/><rect x="90" y="100" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="123" y="100" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="156" y="100" width="26" height="20" rx="4" fill="#4a3b37"/><rect x="189" y="100" width="26" height="20" rx="4" fill="#2a1f1c"/><rect x="123" y="72" width="26" height="20" rx="4" fill="#ffb23e"/><path d="M130 82 l4 4 l8 -8" stroke="#150f0e" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="24" y="124" width="60" height="8" rx="4" fill="#33272a"/></svg>
+        <h3>Site + Agenda</h3>
+        <p>O site com agenda online, para o cliente escolher o próprio horário e você organizar os atendimentos.</p>
+        <a class="btn" href="https://wa.me/5587991833766?text=Ol%C3%A1%2C%20Diego%21%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%3A%20Site%20%2B%20Agenda." target="_blank" rel="noopener">Pedir orçamento</a>
+      </article>
+      <article class="card-serv">
+        <svg class="ilu" viewBox="0 0 240 150" role="img" aria-label="Ilustração de pedidos online"><rect x="8" y="8" width="224" height="134" rx="10" fill="#150f0e" stroke="#2e2321"/><circle cx="22" cy="21" r="3" fill="#3b2f2c"/><circle cx="33" cy="21" r="3" fill="#3b2f2c"/><circle cx="44" cy="21" r="3" fill="#3b2f2c"/><line x1="8" y1="32" x2="232" y2="32" stroke="#2e2321"/><rect x="22" y="44" width="120" height="22" rx="6" fill="#2a1f1c"/><rect x="30" y="49" width="12" height="12" rx="3" fill="#4a3b37"/><rect x="48" y="50" width="48" height="4" rx="2" fill="#6b5232"/><rect x="48" y="57" width="32" height="3" rx="1.5" fill="#33272a"/><circle cx="128" cy="55" r="6" fill="#ffb23e"/><path d="M125 55 h6 M128 52 v6" stroke="#150f0e" stroke-width="1.8" stroke-linecap="round"/><rect x="22" y="72" width="120" height="22" rx="6" fill="#2a1f1c"/><rect x="30" y="77" width="12" height="12" rx="3" fill="#4a3b37"/><rect x="48" y="78" width="48" height="4" rx="2" fill="#6b5232"/><rect x="48" y="85" width="32" height="3" rx="1.5" fill="#33272a"/><circle cx="128" cy="83" r="6" fill="#ffb23e"/><path d="M125 83 h6 M128 80 v6" stroke="#150f0e" stroke-width="1.8" stroke-linecap="round"/><rect x="22" y="100" width="120" height="22" rx="6" fill="#2a1f1c"/><rect x="30" y="105" width="12" height="12" rx="3" fill="#4a3b37"/><rect x="48" y="106" width="48" height="4" rx="2" fill="#6b5232"/><rect x="48" y="113" width="32" height="3" rx="1.5" fill="#33272a"/><circle cx="128" cy="111" r="6" fill="#ffb23e"/><path d="M125 111 h6 M128 108 v6" stroke="#150f0e" stroke-width="1.8" stroke-linecap="round"/><rect x="156" y="44" width="62" height="82" rx="8" fill="#2a1f1c"/><path d="M174 78 h26 l-3 22 h-20z" fill="none" stroke="#ffb23e" stroke-width="3" stroke-linejoin="round"/><path d="M180 78 v-4 a7 7 0 0 1 14 0 v4" fill="none" stroke="#ffb23e" stroke-width="3"/><rect x="166" y="108" width="42" height="10" rx="5" fill="#ffb23e"/></svg>
+        <h3>Site + Pedidos</h3>
+        <p>Cardápio ou catálogo online, com pedidos feitos direto pelo site, como o que fiz no Sabor Conquista.</p>
+        <a class="btn" href="https://wa.me/5587991833766?text=Ol%C3%A1%2C%20Diego%21%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%3A%20Site%20%2B%20Pedidos." target="_blank" rel="noopener">Pedir orçamento</a>
+      </article>
+      <article class="card-serv">
+        <svg class="ilu" viewBox="0 0 240 150" role="img" aria-label="Ilustração de um sistema sob medida"><rect x="8" y="8" width="224" height="134" rx="10" fill="#150f0e" stroke="#2e2321"/><circle cx="22" cy="21" r="3" fill="#3b2f2c"/><circle cx="33" cy="21" r="3" fill="#3b2f2c"/><circle cx="44" cy="21" r="3" fill="#3b2f2c"/><line x1="8" y1="32" x2="232" y2="32" stroke="#2e2321"/><rect x="16" y="40" width="64" height="94" rx="6" fill="#1d1514"/><rect x="24" y="50" width="48" height="7" rx="3.5" fill="#ffb23e"/><rect x="24" y="66" width="40" height="5" rx="2.5" fill="#4a3b37"/><rect x="24" y="78" width="44" height="5" rx="2.5" fill="#33272a"/><rect x="24" y="90" width="36" height="5" rx="2.5" fill="#33272a"/><rect x="92" y="42" width="130" height="10" rx="5" fill="#2a1f1c"/><rect x="96" y="84" width="20" height="34" rx="4" fill="#4a3b37"/><rect x="126" y="66" width="20" height="52" rx="4" fill="#4a3b37"/><rect x="156" y="46" width="20" height="72" rx="4" fill="#ffb23e"/><rect x="186" y="72" width="20" height="46" rx="4" fill="#4a3b37"/><line x1="92" y1="118" x2="222" y2="118" stroke="#2e2321"/></svg>
+        <h3>Sistema sob medida</h3>
+        <p>Cadastros, controle e painel feitos para o seu jeito de trabalhar, como o que fiz no Lumen Care.</p>
+        <a class="btn" href="https://wa.me/5587991833766?text=Ol%C3%A1%2C%20Diego%21%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%3A%20Sistema%20sob%20medida." target="_blank" rel="noopener">Pedir orçamento</a>
+      </article>
+    </div>
+    <div class="serv-final">
+      <p>Não achou o que precisa? Conte a sua ideia e eu te digo se consigo fazer.</p>
+      <a class="btn cheio" href="https://wa.me/5587991833766?text=Ol%C3%A1%2C%20Diego%21%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20tenho%20uma%20ideia%20de%20projeto." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
   </div>
 </section>
 
 <section id="contato" class="sec">
   <div class="wrap">
     <div class="titulo"><small>Vamos conversar</small><h2>Contato</h2></div>
-    <p>Quer falar sobre uma vaga, um projeto ou só trocar uma ideia? Me chame por e-mail ou LinkedIn, baixe meu currículo ou veja meu código no GitHub.</p>
+    <p>Quer falar sobre uma vaga, contratar um site ou só trocar uma ideia? Me chame pelo WhatsApp, e-mail ou LinkedIn, baixe meu currículo ou veja meu código no GitHub.</p>
     <div class="botoes">
       <a class="btn cheio" href="curriculo-diego-santana.pdf" download>Baixar currículo (PDF)</a>
+      <a class="btn" href="https://wa.me/5587991833766?text=Ol%C3%A1%2C%20Diego%21%20Vim%20pelo%20seu%20portf%C3%B3lio." target="_blank" rel="noopener">WhatsApp</a>
       <a class="btn" href="mailto:ds1368833@gmail.com">E-mail</a>
       <a class="btn" href="https://www.linkedin.com/in/diego-santana-503a62210/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://github.com/Diego72454" target="_blank" rel="noopener">GitHub</a>
@@ -225,17 +284,17 @@ addEventListener('keydown',e=>{if(e.key==='Escape')fechaMenu()});
 if('IntersectionObserver' in window){
   const links=[...nav.querySelectorAll('a')];
   const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('ativo',l.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});
-  document.querySelectorAll('#inicio,#sobre,#projetos,#contato').forEach(sec=>spy.observe(sec));
+  document.querySelectorAll('#inicio,#sobre,#projetos,#servicos,#contato').forEach(sec=>spy.observe(sec));
   /* animação suave ao rolar */
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-    const alvos=document.querySelectorAll('.titulo,#sobre p,.skill,.proj,#contato p,.botoes');
+    const alvos=document.querySelectorAll('.titulo,.rotulo,.grande,.sobre-foto,.sobre-texto p,.stats,.skill,.proj,.card-serv,.serv-final,#contato p,.botoes');
     const rev=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visivel');rev.unobserve(e.target);if(e.target.style.transitionDelay)setTimeout(()=>{e.target.style.transitionDelay=''},900)}}),{threshold:.12});
     alvos.forEach((el,i)=>{el.classList.add('reveal');if(el.classList.contains('skill'))el.style.transitionDelay=(i%4)*60+'ms';rev.observe(el)});
   }
 }
 </script>
 
-
+<!-- tubarãozinho que anda pelo site (arquivos na pasta pet) -->
 <script type="module" src="pet/init.js"></script>
 </body>
 </html>
